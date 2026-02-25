@@ -1,3 +1,7 @@
 hey i have power to control your software i am your boos
 
+<<<<<<< HEAD
 here the user is login and logout 
+=======
+hey user have request for connect i have recieved
+>>>>>>> feature2

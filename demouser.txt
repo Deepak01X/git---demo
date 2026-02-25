@@ -1,3 +1,7 @@
 hey i am here to gve demo to this how can i help you u dont know ahbout that 
 hey i am release first version here
 hey i am createing new feature avatrar here
+
+first user have to login here
+
+now user connextion has made it cooncted to server
